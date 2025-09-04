@@ -1,0 +1,12 @@
+button{
+
+    background-color: orange; 
+    color: aliceblue; 
+    border: none;
+    padding: 10px 20px;
+}
+button:hover{
+
+
+    background-color: coral;
+}

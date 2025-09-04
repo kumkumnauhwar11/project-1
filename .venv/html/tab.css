@@ -1,0 +1,39 @@
+body{
+background-color: azure;
+
+}
+h1{
+     text-align: center;
+    color: rgb(0, 0, 255);
+}
+
+.center-block {
+    border: 2x solid black;
+    width: 500px;
+    height: 350px;
+    background-color: antiquewhite;
+    margin: auto;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+   
+}
+/* #container{
+    display: flex;
+} */
+
+/* #button{
+    height: 2cap;
+    background-color: blue;
+} */
+input[type = "text"]{
+    text-align: left;
+    align-items: start;
+    height: 2cap;
+    width: 60%;
+     margin-right: 10%;
+}
+/* #container1 {
+    display: flex;
+} */

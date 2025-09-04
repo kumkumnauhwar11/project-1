@@ -1,0 +1,3 @@
+ hello!!, i'm kumkum and this file is referd to learn python.
+so u r most welcomed.I'm adding this daata to the file to check the function
+ of write mode in the file.
